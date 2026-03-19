@@ -1,0 +1,50 @@
+{
+  "name": "ai-cli-notifier",
+  "version": "1.0.0",
+  "description": "macOS notifications for Claude CLI and Codex CLI with smart response summaries",
+  "bin": {
+    "ai-cli-notifier": "./bin/cli.js",
+    "claude-code-notifier": "./bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "node bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "install.sh",
+    "uninstall.sh",
+    "hook.sh",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-cli",
+    "claude",
+    "claude-cli",
+    "codex",
+    "codex-cli",
+    "notifications",
+    "macos",
+    "terminal-notifier",
+    "hooks",
+    "developer-tools",
+    "openai",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanyangfamily-cell/ai-cli-notifier.git"
+  },
+  "homepage": "https://github.com/hanyangfamily-cell/ai-cli-notifier#readme",
+  "bugs": {
+    "url": "https://github.com/hanyangfamily-cell/ai-cli-notifier/issues"
+  },
+  "os": ["darwin"],
+  "engines": {
+    "node": ">=16"
+  }
+}
